@@ -24,6 +24,8 @@ requirements:
     - python {{ python_min }}
     - setuptools
   run:
+    - python >={{ python_min }}
+    - pillow
     - astor
     - click
     - flask >=2.2
@@ -32,15 +34,14 @@ requirements:
     - matplotlib-base
     - nodejs >=16.15.1a4
     - numpy
-    - pillow
     - psutil
     - pyngrok
-    - python >={{ python_min }}
     - requests
-    - scipy
     - scikit-learn
+    - scipy
     - waitress
-
+    # Not listed upstream but required
+    - six
 
 test:
   source_files:
